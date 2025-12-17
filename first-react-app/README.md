@@ -1,18 +1,9 @@
-# React Task Manager - P1
+# Tasks Manager – React (Part 1)
 
-Small React project to practice:
+A simple React task manager built to practice:
 - useState
-- map & filter
+- map()
+- filter()
 - conditional rendering
-- props
-- reset functionality
 
-## Features
-- Toggle task status
-- Filter completed tasks
-- Reset all tasks
-
-## Tech
-- React
-- Vite
-- JavaScript
+First React learning project.
